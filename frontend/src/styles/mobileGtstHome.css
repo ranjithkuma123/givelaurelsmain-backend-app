@@ -1,0 +1,1681 @@
+@media (max-width: 768px) {
+  .glf-mobile-gtst-home {
+    display: block;
+    overflow: hidden;
+    padding-bottom: 8px;
+    background: linear-gradient(180deg, #f8fbff 0%, #fff 52%, #f5faff 100%);
+    color: #0c2e73;
+  }
+
+  .glf-mobile-gtst-home .gtst-home-icon {
+    display: inline-block !important;
+    flex: 0 0 auto !important;
+    object-fit: contain !important;
+    vertical-align: middle !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero {
+    padding: calc(72px + env(safe-area-inset-top, 0px)) 12px 17px !important;
+    background:
+      radial-gradient(ellipse at 75% 23%, rgba(86, 165, 255, 0.16), transparent 44%),
+      linear-gradient(145deg, #eef7ff, #fff 58%, #edf6ff) !important;
+  }
+
+  .glf-mobile-gtst-home #hero {
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  .glf-mobile-gtst-home #hero > .gtst-hero-inner {
+    min-height: 0 !important;
+    padding: 0 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-inner {
+    display: grid !important;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr) !important;
+    grid-template-areas:
+      "logo visual"
+      "badge visual"
+      "title visual"
+      "subtitle visual"
+      "awards awards"
+      "cta cta" !important;
+    align-items: center !important;
+    column-gap: 10px !important;
+    row-gap: 6px !important;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 560px !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-content {
+    display: contents !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-btn-secondary {
+    font: inherit !important;
+    cursor: pointer !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-logo {
+    grid-area: logo !important;
+    width: clamp(100px, 29vw, 118px) !important;
+    height: 35px !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    object-position: left center !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-badge {
+    grid-area: badge !important;
+    width: fit-content !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 5px 8px !important;
+    font-size: clamp(0.54rem, 2.45vw, 0.66rem) !important;
+    letter-spacing: 0.25px !important;
+    white-space: normal !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-badge-icon {
+    width: 25px !important;
+    height: 25px !important;
+    margin: -4px 2px -4px -3px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-title {
+    grid-area: title !important;
+    width: 100% !important;
+    margin: 1px 0 0 !important;
+    font-size: clamp(1.36rem, 6vw, 1.85rem) !important;
+    line-height: 1.04 !important;
+    letter-spacing: -0.035em !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-subtitle {
+    grid-area: subtitle !important;
+    width: 100% !important;
+    margin: 0 !important;
+    font-size: clamp(0.68rem, 2.75vw, 0.82rem) !important;
+    line-height: 1.3 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-subtitle strong {
+    color: #0c3e9b !important;
+    background: linear-gradient(90deg, #ffe779, #ffd24d) !important;
+    border-radius: 999px !important;
+    padding: 1px 4px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-features,
+  .glf-mobile-gtst-home .gtst-hero-trust-bar,
+  .glf-mobile-gtst-home .gtst-hero-caption,
+  .glf-mobile-gtst-home .gtst-doodle {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-visual {
+    grid-area: visual !important;
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    display: flex !important;
+    width: 100% !important;
+    min-height: 168px !important;
+    height: clamp(168px, 47vw, 220px) !important;
+    max-width: none !important;
+    margin: 0 !important;
+    align-self: center !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-visual-blob {
+    width: 96% !important;
+    height: 96% !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-photo-frame {
+    width: 100% !important;
+    height: 100% !important;
+    border: 3px solid #fff !important;
+    border-radius: 22px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-photo-frame img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-card {
+    grid-area: awards !important;
+    width: 100% !important;
+    margin: 8px 0 2px !important;
+    padding: 8px 8px 9px !important;
+    border: 1px solid #dceaff !important;
+    border-radius: 19px !important;
+    background: rgba(255, 255, 255, 0.96) !important;
+    box-shadow: 0 7px 20px rgba(37, 99, 235, 0.12) !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-header,
+  .glf-mobile-gtst-home .gtst-hero-girls-banner {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-grid {
+    display: flex !important;
+    gap: 8px !important;
+    width: 100% !important;
+    overflow-x: auto !important;
+    overscroll-behavior-x: contain !important;
+    scroll-snap-type: x mandatory !important;
+    scrollbar-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-grid::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-item {
+    display: flex !important;
+    flex: 0 0 47% !important;
+    min-width: 0 !important;
+    min-height: 126px !important;
+    gap: 3px !important;
+    padding: 8px 6px 9px !important;
+    border: 1px solid #e0eafa !important;
+    border-top: 3px solid var(--award-accent) !important;
+    border-radius: 15px !important;
+    background: linear-gradient(180deg, #fff, var(--award-tint)) !important;
+    box-shadow: 0 4px 11px rgba(24, 66, 131, 0.08) !important;
+    scroll-snap-align: start !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-item:nth-child(1) {
+    --award-accent: #16a34a;
+    --award-tint: #f0fff4;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-item:nth-child(2) {
+    --award-accent: #dc2626;
+    --award-tint: #fff3f4;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-item:nth-child(3) {
+    --award-accent: #2563eb;
+    --award-tint: #f1f6ff;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-item + .gtst-hero-award-item {
+    border-left: 1px solid #e0eafa !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-item i {
+    margin: 0 !important;
+    font-size: 1.4rem !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-art {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-prize-image {
+    width: min(100%, 138px) !important;
+    height: 34px !important;
+    margin-top: 3px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-label {
+    color: #173a80 !important;
+    font-size: clamp(0.67rem, 2.9vw, 0.78rem) !important;
+    font-weight: 850 !important;
+    line-height: 1.2 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-sub {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-amount {
+    margin-top: 2px !important;
+    padding: 3px 8px !important;
+    border-radius: 999px !important;
+    background: var(--award-tint) !important;
+    font-size: clamp(0.86rem, 3.8vw, 1.05rem) !important;
+    font-weight: 900 !important;
+    white-space: nowrap !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-cta-row {
+    grid-area: cta !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8px !important;
+    width: 100% !important;
+    margin: 2px 0 0 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-btn-primary,
+  .glf-mobile-gtst-home .gtst-hero-btn-secondary {
+    min-height: 42px !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    padding: 8px 7px !important;
+    border: 1px solid #1d4ed8 !important;
+    border-radius: 999px !important;
+    font-size: clamp(0.67rem, 2.8vw, 0.86rem) !important;
+    line-height: 1.15 !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-section {
+    position: relative !important;
+    overflow: hidden !important;
+    padding: 22px 10px 62px !important;
+    background: linear-gradient(180deg, #f7fbff 0%, #fff 58%, #edf5ff 100%) !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-section .section-tag {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-heading {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-heading-icon {
+    display: grid !important;
+    width: 42px !important;
+    height: 42px !important;
+    flex: 0 0 42px !important;
+    place-items: center !important;
+    border-radius: 14px !important;
+    background: linear-gradient(135deg, #6077ff, #a54bea) !important;
+    box-shadow: 0 7px 15px rgba(90, 87, 239, 0.24) !important;
+    color: #fff !important;
+    font-size: 1.25rem !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-heading-icon-art {
+    width: 48px !important;
+    height: 48px !important;
+    flex: 0 0 48px !important;
+    margin: -3px !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-heading .trusted-title {
+    margin: 0 !important;
+    color: #12418f !important;
+    font-size: clamp(1.22rem, 5.3vw, 1.7rem) !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.035em !important;
+    line-height: 1 !important;
+    text-transform: uppercase !important;
+    white-space: nowrap !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-laurel {
+    color: #f5a400 !important;
+    font-size: 1.05rem !important;
+    transform: rotate(-35deg) !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-laurel-right {
+    transform: scaleX(-1) rotate(-35deg) !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-section .underline,
+  .glf-mobile-gtst-home .section-title .underline {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-subtitle {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    margin: 10px auto 18px !important;
+    color: #10244e !important;
+    font-size: clamp(0.7rem, 3.2vw, 0.92rem) !important;
+    font-weight: 700 !important;
+    line-height: 1.3 !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-subtitle::before,
+  .glf-mobile-gtst-home .important-dates-subtitle::after {
+    width: clamp(14px, 7vw, 32px) !important;
+    height: 3px !important;
+    flex: 0 0 auto !important;
+    border-radius: 999px !important;
+    background: linear-gradient(90deg, #ffd451, #f2a700) !important;
+    content: '' !important;
+  }
+
+  .glf-mobile-gtst-home .dates-timeline {
+    position: relative !important;
+    display: grid !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    gap: 6px !important;
+    overflow: visible !important;
+    padding: 12px 6px 14px !important;
+    border-radius: 20px !important;
+    background: rgba(255, 255, 255, 0.96) !important;
+    box-shadow: 0 10px 22px rgba(48, 105, 190, 0.13) !important;
+    scroll-snap-type: none !important;
+    scrollbar-width: none;
+  }
+
+  .glf-mobile-gtst-home .dates-timeline::-webkit-scrollbar {
+    display: none;
+  }
+
+  .glf-mobile-gtst-home .date-step {
+    position: relative !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    min-height: 112px !important;
+    flex: none !important;
+    align-items: stretch !important;
+    padding: 0 !important;
+    scroll-snap-align: none !important;
+  }
+
+  .glf-mobile-gtst-home .date-step::after {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .date-step-icon {
+    position: absolute !important;
+    top: 0 !important;
+    left: 50% !important;
+    z-index: 2 !important;
+    width: 40px !important;
+    height: 40px !important;
+    margin: 0 !important;
+    border: 0 !important;
+    background: linear-gradient(135deg, var(--date-tint), var(--date-color)) !important;
+    color: #fff !important;
+    transform: translateX(-50%) !important;
+    box-shadow: 0 5px 10px rgba(27, 70, 145, 0.16) !important;
+    font-size: 1.05rem !important;
+  }
+
+  .glf-mobile-gtst-home .date-step-icon-art {
+    width: 40px !important;
+    height: 40px !important;
+    max-width: 100% !important;
+  }
+
+  .glf-mobile-gtst-home .date-step-card {
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 112px !important;
+    gap: 0 !important;
+    margin-top: 18px !important;
+    padding: 26px 3px 6px !important;
+    border: 1.5px solid var(--date-color) !important;
+    border-radius: 14px !important;
+    background: linear-gradient(180deg, var(--date-tint), #fff 78%) !important;
+    box-shadow: 0 6px 13px var(--date-shadow) !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .date-step-label {
+    display: block !important;
+    color: #102653 !important;
+    font-size: clamp(0.55rem, 2.3vw, 0.68rem) !important;
+    font-weight: 900 !important;
+    line-height: 1.15 !important;
+    text-transform: uppercase !important;
+  }
+
+  .glf-mobile-gtst-home .date-step-label::after {
+    display: block !important;
+    width: 28px !important;
+    height: 2px !important;
+    margin: 4px auto 0 !important;
+    border-radius: 999px !important;
+    background: var(--date-color) !important;
+    content: '' !important;
+  }
+
+  .glf-mobile-gtst-home .date-step-date {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 2px !important;
+    margin: auto 0 0 !important;
+    padding-top: 7px !important;
+    color: var(--date-color) !important;
+  }
+
+  .glf-mobile-gtst-home .date-step-date > i {
+    flex: 0 0 auto !important;
+    font-size: 0.85rem !important;
+  }
+
+  .glf-mobile-gtst-home .date-inline-icon-art {
+    width: 14px !important;
+    height: 14px !important;
+    flex: 0 0 14px !important;
+  }
+
+  .glf-mobile-gtst-home .date-step-value {
+    color: #122347 !important;
+    font-size: 0.62rem !important;
+    font-weight: 900 !important;
+    line-height: 1.15 !important;
+    text-align: left !important;
+  }
+
+  .glf-mobile-gtst-home .orange-step {
+    --date-color: #ff9800;
+    --date-tint: #fff2df;
+    --date-shadow: rgba(255, 152, 0, 0.2);
+  }
+
+  .glf-mobile-gtst-home .purple-step {
+    --date-color: #9829e8;
+    --date-tint: #f7eaff;
+    --date-shadow: rgba(152, 41, 232, 0.18);
+  }
+
+  .glf-mobile-gtst-home .blue-step {
+    --date-color: #168af4;
+    --date-tint: #e8f6ff;
+    --date-shadow: rgba(22, 138, 244, 0.18);
+  }
+
+  .glf-mobile-gtst-home .teal-step {
+    --date-color: #0db8a8;
+    --date-tint: #e6fbf8;
+    --date-shadow: rgba(13, 184, 168, 0.18);
+  }
+
+  .glf-mobile-gtst-home .pink-step {
+    --date-color: #ec278e;
+    --date-tint: #fff0f8;
+    --date-shadow: rgba(236, 39, 142, 0.18);
+  }
+
+  .glf-mobile-gtst-home .date-step-desc {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .important-dates-section::after {
+    position: absolute !important;
+    right: -5% !important;
+    bottom: -1px !important;
+    left: -5% !important;
+    height: 48px !important;
+    background: linear-gradient(170deg, #71b8fa 0 39%, #1053d0 40% 69%, #ffc329 70% 100%) !important;
+    clip-path: polygon(0 0, 18% 68%, 42% 76%, 67% 28%, 84% 16%, 100% 0, 100% 100%, 0 100%) !important;
+    content: '' !important;
+    pointer-events: none !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation {
+    position: relative !important;
+    isolation: isolate !important;
+    display: block !important;
+    margin: 0 8px 12px !important;
+    padding: 19px 12px 17px !important;
+    overflow: hidden !important;
+    border: 1px solid #b9dcff !important;
+    border-radius: 26px !important;
+    background:
+      radial-gradient(ellipse at 14% 0%, rgba(96, 173, 255, 0.18), transparent 38%),
+      radial-gradient(ellipse at 90% 94%, rgba(255, 201, 49, 0.14), transparent 32%),
+      linear-gradient(145deg, #f3faff 0%, #fff 50%, #edf7ff 100%) !important;
+    box-shadow: 0 12px 28px rgba(28, 91, 165, 0.14), inset 0 0 0 3px rgba(255, 255, 255, 0.8) !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation::before,
+  .glf-mobile-gtst-home .gtst-mobile-foundation::after {
+    position: absolute !important;
+    z-index: -1 !important;
+    right: -24px !important;
+    left: -24px !important;
+    height: 14px !important;
+    background: linear-gradient(90deg, #0755c8 0 16%, #ffc629 16% 25%, transparent 25% 80%, #ffc629 80% 89%, #0755c8 89% 100%) !important;
+    content: '' !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation::before {
+    top: 0 !important;
+    clip-path: polygon(0 0, 100% 0, 100% 10%, 0 100%) !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation::after {
+    bottom: 0 !important;
+    clip-path: polygon(0 90%, 100% 0, 100% 100%, 0 100%) !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-brand {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px !important;
+    margin: 5px auto 13px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-brand > .gtst-mobile-foundation-orbit {
+    width: min(100%, 320px) !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-badges {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    gap: 8px !important;
+    margin: 0 0 11px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-badges span {
+    display: flex !important;
+    min-height: 42px !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    padding: 7px 6px !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #1677eb, #0648bb) !important;
+    color: #fff !important;
+    font-size: clamp(0.57rem, 2.7vw, 0.73rem) !important;
+    font-weight: 850 !important;
+    line-height: 1.15 !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-badges span + span {
+    background: linear-gradient(135deg, #ffdf57, #ffb918) !important;
+    color: #153b78 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-badges i {
+    flex: 0 0 auto !important;
+    font-size: 1rem !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-badges .gtst-home-icon {
+    width: 27px !important;
+    height: 27px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-mission {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    margin: 0 auto 13px !important;
+    color: #102b59 !important;
+    font-size: clamp(0.68rem, 3.1vw, 0.82rem) !important;
+    font-weight: 600 !important;
+    line-height: 1.4 !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-mission > i {
+    flex: 0 0 auto !important;
+    color: #e8ab17 !important;
+    font-size: 1.1rem !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-mission > i:last-child {
+    transform: scaleX(-1) !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars > div {
+    display: flex !important;
+    min-height: 108px !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+    padding: 9px 5px !important;
+    border: 1px solid #dcecff !important;
+    border-bottom: 3px solid var(--focus-color) !important;
+    border-radius: 17px !important;
+    background: rgba(255, 255, 255, 0.94) !important;
+    color: #102b59 !important;
+    box-shadow: 0 6px 15px rgba(20, 67, 129, 0.09) !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars i {
+    display: grid !important;
+    width: 48px !important;
+    height: 48px !important;
+    place-items: center !important;
+    border-radius: 50% !important;
+    background: var(--focus-tint) !important;
+    color: var(--focus-color) !important;
+    font-size: 1.45rem !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars .gtst-home-icon {
+    width: 62px !important;
+    height: 62px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars span {
+    font-size: clamp(0.73rem, 3.2vw, 0.88rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.17 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars .focus-skills {
+    --focus-color: #8c25d8;
+    --focus-tint: #f2e5ff;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars .focus-community {
+    --focus-color: #16a34a;
+    --focus-tint: #e2f8e9;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars .focus-women {
+    --focus-color: #e7218b;
+    --focus-tint: #ffe4f2;
+  }
+
+  .glf-mobile-gtst-home .gtst-mobile-foundation-pillars .focus-talent {
+    --focus-color: #e99c00;
+    --focus-tint: #fff2ce;
+  }
+
+  .glf-mobile-gtst-home #foundation {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .awards-section,
+  .glf-mobile-gtst-home .exam-highlights-section,
+  .glf-mobile-gtst-home .eligibility-section,
+  .glf-mobile-gtst-home .why-gtst-section {
+    padding: 17px 10px 13px !important;
+    background: linear-gradient(180deg, #fff, #f7fbff) !important;
+  }
+
+  .glf-mobile-gtst-home .awards-section {
+    position: relative !important;
+    overflow: hidden !important;
+    padding: 25px 10px 48px !important;
+    background:
+      radial-gradient(ellipse at 50% 25%, rgba(84, 146, 255, 0.12), transparent 55%),
+      linear-gradient(180deg, #f5f9ff 0%, #fff 60%, #eef6ff 100%) !important;
+  }
+
+  .glf-mobile-gtst-home .awards-section::after {
+    position: absolute !important;
+    right: -5% !important;
+    bottom: -1px !important;
+    left: -5% !important;
+    height: 38px !important;
+    background: linear-gradient(170deg, #70b8fa 0 39%, #1053d0 40% 69%, #ffc329 70% 100%) !important;
+    clip-path: polygon(0 0, 18% 68%, 42% 76%, 67% 28%, 84% 16%, 100% 0, 100% 100%, 0 100%) !important;
+    content: '' !important;
+    pointer-events: none !important;
+  }
+
+  .glf-mobile-gtst-home .section-title {
+    margin: 0 auto 8px !important;
+  }
+
+  .glf-mobile-gtst-home .section-title .section-tag {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    margin-bottom: 7px !important;
+    padding: 6px 12px !important;
+    border: 1px solid #d5e4ff !important;
+    border-radius: 999px !important;
+    background: linear-gradient(135deg, #eaf2ff, #fff) !important;
+    box-shadow: 0 4px 10px rgba(31, 83, 164, 0.1) !important;
+    color: #123d8e !important;
+    font-size: 0.62rem !important;
+    letter-spacing: 0.55px !important;
+  }
+
+  .glf-mobile-gtst-home .section-tag-icon {
+    width: 27px !important;
+    height: 27px !important;
+  }
+
+  .glf-mobile-gtst-home .awards-section .section-title h2 {
+    margin: 2px 0 4px !important;
+    background: linear-gradient(90deg, #0b3f9f 0%, #1b55c6 52%, #8a32d7 100%) !important;
+    background-clip: text !important;
+    color: transparent !important;
+    font-size: clamp(1.48rem, 6.2vw, 2rem) !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.035em !important;
+    line-height: 1.08 !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
+
+  .glf-mobile-gtst-home .awards-section .section-title .underline {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .awards-subtitle,
+  .glf-mobile-gtst-home .eligibility-subtitle,
+  .glf-mobile-gtst-home .why-gtst-section .section-title > p {
+    margin: 5px auto 0 !important;
+    font-size: 0.72rem !important;
+    line-height: 1.35 !important;
+  }
+
+  .glf-mobile-gtst-home .awards-subtitle {
+    max-width: 340px !important;
+    color: #233d68 !important;
+    font-weight: 600 !important;
+  }
+
+  .glf-mobile-gtst-home .awards-grid {
+    display: grid !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    margin: 12px 0 0 !important;
+    padding: 10px 0 14px !important;
+    overflow: visible !important;
+    scroll-snap-type: none !important;
+    scrollbar-width: none !important;
+  }
+
+  .glf-mobile-gtst-home .awards-grid::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .award-card {
+    position: relative !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    min-height: 172px !important;
+    align-items: center !important;
+    margin: 0 !important;
+    padding: 16px 5px 9px !important;
+    overflow: hidden !important;
+    border: 2px solid transparent !important;
+    border-radius: 18px !important;
+    background:
+      linear-gradient(180deg, var(--award-tint), #fff 76%) padding-box,
+      var(--award-border) border-box !important;
+    box-shadow: 0 6px 14px var(--award-shadow) !important;
+    scroll-snap-align: none !important;
+  }
+
+  .glf-mobile-gtst-home .award-card::before {
+    top: 0 !important;
+    width: 100% !important;
+    height: 7px !important;
+    background: var(--award-border) !important;
+  }
+
+  .glf-mobile-gtst-home .gold-award {
+    --award-border: linear-gradient(90deg, #ffc928, #ff8a00);
+    --award-tint: #fff5d8;
+    --award-shadow: rgba(215, 144, 0, 0.2);
+    --award-main: #f0a000;
+    --award-bar: linear-gradient(100deg, #176bd5, #06439f);
+  }
+
+  .glf-mobile-gtst-home .silver-award {
+    --award-border: linear-gradient(90deg, #51c2ff, #0879e5);
+    --award-tint: #e8f6ff;
+    --award-shadow: rgba(28, 132, 226, 0.18);
+    --award-main: #0983df;
+    --award-bar: linear-gradient(100deg, #1689ed, #0746ac);
+  }
+
+  .glf-mobile-gtst-home .bronze-award {
+    --award-border: linear-gradient(90deg, #b34bf5, #6b1fce);
+    --award-tint: #f4eaff;
+    --award-shadow: rgba(117, 41, 204, 0.19);
+    --award-main: #8629d7;
+    --award-bar: linear-gradient(100deg, #7430d6, #3e0c99);
+  }
+
+  .glf-mobile-gtst-home .award-rank,
+  .glf-mobile-gtst-home .award-perks {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .award-icon {
+    width: 54px !important;
+    height: 54px !important;
+    flex: 0 0 54px !important;
+    margin: 0 auto 5px !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    color: var(--award-main) !important;
+    font-size: 2rem !important;
+  }
+
+  .glf-mobile-gtst-home .award-icon-art {
+    width: 58px !important;
+    height: 58px !important;
+    max-width: 100% !important;
+  }
+
+  .glf-mobile-gtst-home .award-card h3 {
+    min-height: 49px !important;
+    margin: 0 0 6px !important;
+    color: #102b67 !important;
+    font-size: clamp(0.68rem, 2.7vw, 0.8rem) !important;
+    font-weight: 850 !important;
+    line-height: 1.15 !important;
+  }
+
+  .glf-mobile-gtst-home .award-amount {
+    width: 100% !important;
+    margin: auto 0 0 !important;
+    padding: 7px 3px !important;
+    border-radius: 12px !important;
+    background: var(--award-bar) !important;
+    box-shadow: 0 4px 9px var(--award-shadow) !important;
+    color: #ffe34f !important;
+    font-size: clamp(0.62rem, 2.55vw, 0.72rem) !important;
+    font-weight: 900 !important;
+    line-height: 1.15 !important;
+    white-space: normal !important;
+  }
+
+  .glf-mobile-gtst-home .scholarship-notes {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+    margin: 3px auto 0 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-note-card {
+    width: 100% !important;
+    min-height: 82px !important;
+    flex: 0 0 auto !important;
+    gap: 11px !important;
+    padding: 12px 13px !important;
+    border: 1px solid #deebfc !important;
+    border-radius: 18px !important;
+    background: linear-gradient(110deg, #fff, #f7faff) !important;
+    box-shadow: 0 7px 17px rgba(32, 75, 137, 0.1) !important;
+    color: #132d5e !important;
+    font-size: clamp(0.76rem, 3.2vw, 0.9rem) !important;
+    font-weight: 600 !important;
+    line-height: 1.35 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-note-card i {
+    width: 50px !important;
+    height: 50px !important;
+    flex: 0 0 50px !important;
+    font-size: 1.25rem !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-note-card .note-icon-art {
+    width: 58px !important;
+    height: 58px !important;
+    flex: 0 0 58px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-note-card:first-child i {
+    background: linear-gradient(135deg, #d8c6ff, #a277ed) !important;
+    color: #5b2ab2 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-note-card:last-child i {
+    background: linear-gradient(135deg, #ffd8f2, #ed8fc9) !important;
+    color: #cb2887 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-note-card strong {
+    color: #0e2d68 !important;
+    font-weight: 900 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-note-highlight {
+    display: inline-block !important;
+    margin: 3px 0 0 !important;
+    padding: 2px 8px !important;
+    border-radius: 999px !important;
+    background: linear-gradient(90deg, #ffe667, #ffbd24) !important;
+    color: #133b82 !important;
+    font-weight: 900 !important;
+  }
+
+  .glf-mobile-gtst-home .exam-highlights-section {
+    position: relative !important;
+    overflow: hidden !important;
+    padding: 25px 10px 43px !important;
+    background:
+      radial-gradient(ellipse at 50% 20%, rgba(84, 146, 255, 0.12), transparent 56%),
+      linear-gradient(180deg, #f5f9ff 0%, #fff 60%, #eef6ff 100%) !important;
+  }
+
+  .glf-mobile-gtst-home .exam-highlights-section::after {
+    position: absolute !important;
+    right: -5% !important;
+    bottom: -1px !important;
+    left: -5% !important;
+    height: 34px !important;
+    background: linear-gradient(170deg, #70b8fa 0 39%, #1053d0 40% 69%, #ffc329 70% 100%) !important;
+    clip-path: polygon(0 0, 18% 68%, 42% 76%, 67% 28%, 84% 16%, 100% 0, 100% 100%, 0 100%) !important;
+    content: '' !important;
+    pointer-events: none !important;
+  }
+
+  .glf-mobile-gtst-home .exam-highlights-section .section-title {
+    position: relative !important;
+    z-index: 1 !important;
+    margin: 0 auto 10px !important;
+  }
+
+  .glf-mobile-gtst-home .exam-highlights-section .section-tag {
+    margin-bottom: 7px !important;
+    padding: 6px 12px !important;
+    font-size: 0.62rem !important;
+    letter-spacing: 0.55px !important;
+  }
+
+  .glf-mobile-gtst-home .highlight-heading {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+  }
+
+  .glf-mobile-gtst-home .highlight-heading h2 {
+    margin: 1px 0 0 !important;
+    background: linear-gradient(90deg, #0b3f9f 0%, #1b55c6 52%, #8a32d7 100%) !important;
+    background-clip: text !important;
+    color: transparent !important;
+    font-size: clamp(1.48rem, 6.2vw, 2rem) !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.035em !important;
+    line-height: 1.08 !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
+
+  .glf-mobile-gtst-home .highlight-heading-laurel {
+    color: #e9aa1c !important;
+    font-size: 1.15rem !important;
+    transform: rotate(-35deg) !important;
+  }
+
+  .glf-mobile-gtst-home .highlight-heading-laurel-right {
+    transform: scaleX(-1) rotate(-35deg) !important;
+  }
+
+  .glf-mobile-gtst-home .exam-highlights-section .underline {
+    width: 58px !important;
+    height: 4px !important;
+    margin: 8px auto 0 !important;
+    border-radius: 999px !important;
+    background: linear-gradient(90deg, #ffd950, #edaa13) !important;
+  }
+
+  .glf-mobile-gtst-home .highlights {
+    position: relative !important;
+    z-index: 1 !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+    margin: 13px auto 0 !important;
+  }
+
+  .glf-mobile-gtst-home .highlight-item {
+    display: flex !important;
+    min-width: 0 !important;
+    min-height: 178px !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    padding: 12px 7px 13px !important;
+    border: 1px solid #dceaff !important;
+    border-bottom: 4px solid var(--highlight-color) !important;
+    border-radius: 20px !important;
+    background: linear-gradient(180deg, #fff, var(--highlight-tint)) !important;
+    box-shadow: 0 8px 18px rgba(23, 73, 139, 0.1) !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .highlight-online {
+    --highlight-color: #0876e8;
+    --highlight-tint: #f0f7ff;
+  }
+
+  .glf-mobile-gtst-home .highlight-levels {
+    --highlight-color: #f1a400;
+    --highlight-tint: #fff8e6;
+  }
+
+  .glf-mobile-gtst-home .highlight-concepts {
+    --highlight-color: #8528d5;
+    --highlight-tint: #f7f0ff;
+  }
+
+  .glf-mobile-gtst-home .highlight-analytical {
+    --highlight-color: #15a34a;
+    --highlight-tint: #effbf2;
+  }
+
+  .glf-mobile-gtst-home .highlight-future {
+    --highlight-color: #e7218b;
+    --highlight-tint: #fff1f8;
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 5px);
+  }
+
+  .glf-mobile-gtst-home .highlight-icon-wrap {
+    display: grid !important;
+    width: 82px !important;
+    height: 82px !important;
+    flex: 0 0 82px !important;
+    place-items: center !important;
+    margin: 0 auto 9px !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .glf-mobile-gtst-home .highlight-icon-img {
+    width: 88px !important;
+    height: 88px !important;
+    border-radius: 0 !important;
+    object-fit: contain !important;
+  }
+
+  .glf-mobile-gtst-home .highlight-item h4 {
+    display: block !important;
+    min-height: 40px !important;
+    margin: auto 0 0 !important;
+    color: #102b67 !important;
+    font-size: clamp(0.82rem, 3.7vw, 0.98rem) !important;
+    font-weight: 850 !important;
+    line-height: 1.18 !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-section {
+    overflow: hidden !important;
+    max-width: none !important;
+    margin: 10px 8px !important;
+    padding: 22px 12px 17px !important;
+    border: 1px solid #cfe4ff !important;
+    border-radius: 22px !important;
+    background:
+      radial-gradient(ellipse at 50% 28%, rgba(80, 153, 244, 0.12), transparent 60%),
+      linear-gradient(145deg, #f1f8ff 0%, #fff 52%, #edf6ff 100%) !important;
+    box-shadow: 0 10px 25px rgba(20, 77, 146, 0.1) !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-section .section-title {
+    margin: 0 auto 13px !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-section .section-tag {
+    display: inline-flex !important;
+    margin-bottom: 6px !important;
+    padding: 5px 11px !important;
+    border: 1px solid #ffd15a !important;
+    border-radius: 999px !important;
+    background: #fff !important;
+    color: #1551b4 !important;
+    font-size: 0.64rem !important;
+    font-weight: 850 !important;
+    letter-spacing: 0.5px !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-section .section-title h2 {
+    margin: 2px 0 0 !important;
+    background: linear-gradient(90deg, #123c91, #5b2bce) !important;
+    background-clip: text !important;
+    font-size: clamp(1.55rem, 6.5vw, 2rem) !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.035em !important;
+    line-height: 1.08 !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-section .section-title .underline {
+    width: 52px !important;
+    height: 4px !important;
+    margin: 7px auto !important;
+    border-radius: 999px !important;
+    background: linear-gradient(90deg, #ffd950, #eaa90c) !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-section .section-title p {
+    margin: 0 !important;
+    color: #243f7c !important;
+    font-size: 0.74rem !important;
+    line-height: 1.35 !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-subject-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+    margin: 0 0 13px !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-subject-card {
+    min-width: 0 !important;
+    min-height: 106px !important;
+    gap: 5px !important;
+    padding: 10px 6px 9px !important;
+    border: 1px solid #dceaff !important;
+    border-bottom: 4px solid var(--subject-accent) !important;
+    border-radius: 17px !important;
+    background: linear-gradient(180deg, #fff, var(--subject-tint)) !important;
+    box-shadow: 0 6px 15px rgba(27, 73, 138, 0.09) !important;
+    justify-content: center !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-subject-card:nth-child(1) {
+    --subject-accent: #0876e8;
+    --subject-tint: #f0f7ff;
+  }
+
+  .glf-mobile-gtst-home .syllabus-subject-card:nth-child(2) {
+    --subject-accent: #16a34a;
+    --subject-tint: #effbf2;
+  }
+
+  .glf-mobile-gtst-home .syllabus-subject-card:nth-child(3) {
+    --subject-accent: #f1a400;
+    --subject-tint: #fff8e6;
+  }
+
+  .glf-mobile-gtst-home .syllabus-subject-card:nth-child(4) {
+    --subject-accent: #df2187;
+    --subject-tint: #fff1f8;
+  }
+
+  .glf-mobile-gtst-home .subject-icon-wrap {
+    width: 68px !important;
+    height: 68px !important;
+    margin: 0 auto !important;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .glf-mobile-gtst-home .subject-icon-art {
+    width: 72px !important;
+    height: 72px !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-subject-card .subject-icon {
+    font-size: 1.72rem !important;
+  }
+
+  .glf-mobile-gtst-home .button-icon-art {
+    width: 25px !important;
+    height: 25px !important;
+    margin: -4px 2px -4px 0 !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-info-icon {
+    width: 34px !important;
+    height: 34px !important;
+    margin-right: 4px !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-subject-card h4 {
+    margin: 0 !important;
+    color: #123477 !important;
+    font-size: clamp(0.86rem, 3.8vw, 1rem) !important;
+    font-weight: 850 !important;
+    line-height: 1.15 !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-class-section {
+    margin-top: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .glf-mobile-gtst-home .class-selector {
+    margin: 0 0 12px !important;
+  }
+
+  .glf-mobile-gtst-home .class-buttons {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+  }
+
+  .glf-mobile-gtst-home .class-buttons button {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 40px !important;
+    padding: 7px 3px !important;
+    border-width: 1.5px !important;
+    font-size: clamp(0.61rem, 2.9vw, 0.75rem) !important;
+    font-weight: 800 !important;
+    white-space: nowrap !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-actions {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    margin-top: 0 !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-actions .view-btn,
+  .glf-mobile-gtst-home .syllabus-actions .download-btn {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 46px !important;
+    justify-content: center !important;
+    margin: 0 !important;
+    padding: 8px 5px !important;
+    border-radius: 999px !important;
+    font-size: clamp(0.64rem, 3vw, 0.78rem) !important;
+    font-weight: 850 !important;
+    gap: 5px !important;
+    white-space: nowrap !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-info {
+    width: 100% !important;
+    margin: 13px 0 0 !important;
+    padding: 12px 12px 13px !important;
+    border: 1px solid #c7e0ff !important;
+    border-left: 3px solid #2478e5 !important;
+    border-radius: 16px !important;
+    background: linear-gradient(120deg, #eaf5ff, #dcedff) !important;
+    box-shadow: 0 5px 13px rgba(28, 91, 164, 0.1) !important;
+    text-align: left !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-info p:first-child {
+    margin: 0 !important;
+    color: #123477 !important;
+    font-size: clamp(0.82rem, 3.7vw, 0.98rem) !important;
+    font-weight: 900 !important;
+    line-height: 1.25 !important;
+  }
+
+  .glf-mobile-gtst-home .syllabus-info p:not(:first-child) {
+    display: block !important;
+    margin: 6px 0 0 !important;
+    color: #244575 !important;
+    font-size: 0.72rem !important;
+    line-height: 1.4 !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    margin-top: 17px !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-section {
+    padding: 22px 8px 28px !important;
+    background:
+      radial-gradient(ellipse at 50% 20%, rgba(84, 146, 255, 0.1), transparent 58%),
+      linear-gradient(180deg, #f5f9ff 0%, #fff 58%, #eef6ff 100%) !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-eligibility-container {
+    max-width: none !important;
+    padding: 0 7px !important;
+    border: 1px solid #d5e7ff !important;
+    border-radius: 22px !important;
+    background: rgba(255, 255, 255, 0.68) !important;
+    box-shadow: 0 8px 22px rgba(20, 77, 146, 0.08) !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-section .section-title {
+    margin: 0 auto !important;
+    padding-top: 18px !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-section .section-tag {
+    margin-bottom: 6px !important;
+    padding: 5px 11px !important;
+    border: 1px solid #ffd15a !important;
+    border-radius: 999px !important;
+    background: #fff !important;
+    color: #1551b4 !important;
+    font-size: 0.63rem !important;
+    font-weight: 850 !important;
+    letter-spacing: 0.45px !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-section .section-title h2 {
+    margin: 2px 0 0 !important;
+    background: linear-gradient(90deg, #123c91, #5b2bce) !important;
+    background-clip: text !important;
+    font-size: clamp(1.7rem, 7vw, 2.15rem) !important;
+    font-weight: 900 !important;
+    letter-spacing: -0.035em !important;
+    line-height: 1.08 !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-section .section-title .underline {
+    width: 52px !important;
+    height: 4px !important;
+    margin: 7px auto !important;
+    border-radius: 999px !important;
+    background: linear-gradient(90deg, #ffd950, #eaa90c) !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-subtitle {
+    max-width: 290px !important;
+    margin: 0 auto !important;
+    color: #243f7c !important;
+    font-size: 0.77rem !important;
+    line-height: 1.4 !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card {
+    --eligibility-accent: #1d72e8;
+    --eligibility-tint: #f0f7ff;
+    display: flex !important;
+    min-width: 0 !important;
+    min-height: 195px !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    padding: 17px 9px 13px !important;
+    border: 1px solid #dceaff !important;
+    border-top: 4px solid var(--eligibility-accent) !important;
+    border-radius: 18px !important;
+    background: linear-gradient(180deg, #fff, var(--eligibility-tint)) !important;
+    box-shadow: 0 7px 17px rgba(23, 73, 139, 0.1) !important;
+    text-align: center !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card.card-1 {
+    --eligibility-accent: #0876e8;
+    --eligibility-tint: #f0f7ff;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card.card-2 {
+    --eligibility-accent: #0eaa69;
+    --eligibility-tint: #effbf5;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card.card-3 {
+    --eligibility-accent: #efa500;
+    --eligibility-tint: #fff9e9;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card.card-4 {
+    --eligibility-accent: #df2187;
+    --eligibility-tint: #fff2f8;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card .card-accent {
+    top: 0 !important;
+    right: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 4px !important;
+    background: var(--eligibility-accent) !important;
+  }
+
+  .glf-mobile-gtst-home .card-icon-wrapper {
+    width: 70px !important;
+    height: 70px !important;
+    flex: 0 0 70px !important;
+    margin: 2px auto 8px !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    font-size: 1.25rem !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-icon-art {
+    width: 76px !important;
+    height: 76px !important;
+    max-width: none !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card h3 {
+    margin: 0 0 6px !important;
+    color: #123477 !important;
+    font-size: clamp(0.76rem, 3.35vw, 0.9rem) !important;
+    font-weight: 850 !important;
+    line-height: 1.18 !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card p {
+    margin: 0 !important;
+    color: #34445f !important;
+    font-size: clamp(0.72rem, 3.1vw, 0.8rem) !important;
+    line-height: 1.38 !important;
+  }
+
+  .glf-mobile-gtst-home .why-gtst-container {
+    padding: 0 !important;
+  }
+
+  .glf-mobile-gtst-home .why-premium-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    margin: 10px 0 !important;
+  }
+
+  .glf-mobile-gtst-home .why-premium-card {
+    min-width: 0 !important;
+    padding: 11px 7px !important;
+    border-radius: 13px !important;
+  }
+
+  .glf-mobile-gtst-home .why-premium-icon {
+    margin-bottom: 3px !important;
+    font-size: 1rem !important;
+    background: transparent !important;
+  }
+
+  .glf-mobile-gtst-home .why-icon-art {
+    width: 64px !important;
+    height: 64px !important;
+  }
+
+  .glf-mobile-gtst-home .why-premium-card h3 {
+    margin: 2px 0 3px !important;
+    font-size: 0.65rem !important;
+    line-height: 1.2 !important;
+  }
+
+  .glf-mobile-gtst-home .why-premium-card p {
+    margin: 0 !important;
+    font-size: 0.53rem !important;
+    line-height: 1.24 !important;
+  }
+
+  .glf-mobile-gtst-home .cta-box {
+    width: calc(100% - 16px) !important;
+    margin: 8px auto 12px !important;
+    padding: 15px 9px !important;
+    border-radius: 17px !important;
+  }
+
+  .glf-mobile-gtst-home .cta-box > div:first-of-type {
+    margin-bottom: 7px !important;
+  }
+
+  .glf-mobile-gtst-home .cta-box h2 {
+    font-size: 0.9rem !important;
+    line-height: 1.25 !important;
+  }
+
+  .glf-mobile-gtst-home .cta-icon-art {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  .glf-mobile-gtst-home .cta-countdown {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 5px !important;
+    margin-top: 10px !important;
+  }
+
+  .glf-mobile-gtst-home .countdown-block {
+    min-width: 0 !important;
+    padding: 6px 3px !important;
+    border-radius: 10px !important;
+  }
+
+  .glf-mobile-gtst-home .countdown-number {
+    font-size: 1.1rem !important;
+  }
+
+  .glf-mobile-gtst-home .countdown-label {
+    font-size: 0.52rem !important;
+  }
+
+  .glf-mobile-gtst-home .cta-benefits {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .btn-register-attractive {
+    margin: 9px 0 !important;
+    padding: 8px 17px !important;
+    font-size: 0.75rem !important;
+  }
+
+  .glf-mobile-gtst-home .cta-dates-box {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 6px !important;
+    margin-top: 5px !important;
+  }
+}
+
+@media (max-width: 380px) {
+  .glf-mobile-gtst-home .gtst-hero-inner {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas:
+      "logo"
+      "badge"
+      "title"
+      "subtitle"
+      "visual"
+      "awards"
+      "cta" !important;
+    row-gap: 7px !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-visual {
+    width: 100% !important;
+    min-height: 0 !important;
+    height: clamp(160px, 54vw, 190px) !important;
+    margin: 2px auto 0 !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-title {
+    max-width: 100% !important;
+    font-size: clamp(1.62rem, 8.5vw, 2rem) !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-subtitle {
+    max-width: 100% !important;
+    font-size: 0.78rem !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-award-item {
+    flex-basis: 47% !important;
+  }
+
+  .glf-mobile-gtst-home .gtst-hero-cta-row {
+    gap: 7px !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 9px !important;
+    margin-top: 14px !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card {
+    display: grid !important;
+    grid-template-columns: 52px minmax(0, 1fr) !important;
+    grid-template-areas:
+      "icon title"
+      "icon description" !important;
+    align-items: center !important;
+    column-gap: 11px !important;
+    min-height: 112px !important;
+    padding: 16px 13px !important;
+    border-top: 1px solid #dceaff !important;
+    border-left: 4px solid var(--eligibility-accent) !important;
+    border-radius: 16px !important;
+    text-align: left !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card .card-accent {
+    display: none !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card .card-icon-wrapper {
+    grid-area: icon !important;
+    width: 48px !important;
+    height: 48px !important;
+    margin: 0 !important;
+    justify-self: center !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card .eligibility-icon-art {
+    width: 58px !important;
+    height: 58px !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card h3 {
+    grid-area: title !important;
+    align-self: end !important;
+    margin: 0 0 4px !important;
+    font-size: 0.88rem !important;
+  }
+
+  .glf-mobile-gtst-home .eligibility-card p {
+    grid-area: description !important;
+    align-self: start !important;
+    font-size: 0.75rem !important;
+    line-height: 1.38 !important;
+  }
+}
